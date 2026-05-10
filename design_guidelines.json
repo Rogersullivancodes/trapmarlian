@@ -1,0 +1,133 @@
+{
+  "project_name": "Trapmarlian Artist Website",
+  "theme": "DARK",
+  "archetype": "Swiss & High-Contrast (Archetype 4) merged with Cinematic Street (Archetype 5)",
+  "emotional_tone": "Raw, gritty, street-credible, commanding, and cinematic.",
+  "design_philosophy": "Embrace tension through asymmetry, massive typography, and deep negative space. Reject 'tech-bro' purple gradients; use heavy film grain, pitch-black voids, and stark blood-red accents to evoke a dark trap/afro-beat atmosphere.",
+  "colors": {
+    "background": {
+      "primary": "#050505",
+      "secondary": "#0A0A0A",
+      "tertiary": "#121212",
+      "overlay": "rgba(5, 5, 5, 0.7)"
+    },
+    "text": {
+      "primary": "#F5F5F5",
+      "secondary": "#A3A3A3",
+      "muted": "#737373"
+    },
+    "accent": {
+      "primary": "#E60000",
+      "primary_hover": "#FF1A1A",
+      "secondary": "#242424"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.1)",
+      "focus": "#E60000"
+    }
+  },
+  "typography": {
+    "pairings": {
+      "heading": "Anton, sans-serif",
+      "body": "IBM Plex Mono, monospace"
+    },
+    "rules": {
+      "h1": "text-6xl md:text-8xl lg:text-[10vw] font-normal uppercase tracking-tighter leading-none",
+      "h2": "text-4xl md:text-5xl lg:text-7xl font-normal uppercase tracking-tight leading-none",
+      "h3": "text-2xl md:text-3xl font-normal uppercase tracking-tight",
+      "body": "text-base md:text-lg font-mono leading-relaxed text-secondary",
+      "labels": "text-xs md:text-sm font-mono uppercase tracking-[0.2em] text-muted",
+      "links": "font-mono text-sm uppercase tracking-wider hover:text-accent-primary transition-colors"
+    },
+    "cdn_imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,600&display=swap');"
+    ]
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 md:py-32 lg:py-48",
+    "container_width": "max-w-[1400px] mx-auto px-6 md:px-12",
+    "grid_system": "Use bento-style asymmetrical grids (grid-cols-1 md:grid-cols-12 gap-8). Break symmetry.",
+    "border_radius": "rounded-none",
+    "surface_strategy": "Flat solid surfaces or sheer glass with 1px border. No soft drop shadows. Use harsh inset shadows or sheer opacity."
+  },
+  "motion_and_interactions": {
+    "scrolling": "Lenis smooth scrolling is MANDATORY. Settings: duration 1.2, smoothTouch true.",
+    "hero_animation": "Ken Burns effect on hero background image (scale from 1.1 to 1.0 over 15 seconds) using Framer Motion.",
+    "scroll_reveals": "Framer Motion 'whileInView'. Initial: { opacity: 0, y: 40 }. Animate: { opacity: 1, y: 0 }. Transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] }.",
+    "hover_states": "Images convert from grayscale to color on hover. Text links strike-through or text-accent-primary on hover.",
+    "marquee": "react-fast-marquee running continuously with border-y border-white/10. Font: Anton, text-6xl or larger, uppercase, no spaces, just dots separating."
+  },
+  "components": {
+    "buttons": "Flat rectangular, pure black or blood red background, stark white text, 1px solid border. Hover: invert colors or slide-up text animation.",
+    "cards": "Cardless approach preferred. If borders are needed, 1px border-white/10. No border-radius.",
+    "inputs": "Shadcn UI heavily customized. rounded-none, border-b border-white/20, bg-transparent, focus:border-accent-primary focus:ring-0.",
+    "modals": "Newsletter and Cookie Consent must use Shadcn Dialog. Backdrop blur heavily (backdrop-blur-xl bg-black/80). Sharp corners. Border 1px red or white/10.",
+    "navigation": "Sticky top navigation (z-50). backdrop-blur-md bg-black/50. Minimal links (Bio, Music, Tour, Merch).",
+    "icons": "Phosphor Icons (@phosphor-icons/react) with sharp/duotone styles."
+  },
+  "sections_and_content": {
+    "hero": {
+      "layout": "Full viewport (h-screen). Absolute background image with bg-black/60 overlay. Centered massive text: 'TRAPMARLIAN'. Subtitle in mono font.",
+      "features": ["Ken Burns effect", "Scroll down indicator"]
+    },
+    "marquee_strip": {
+      "content": "TRAPMARLIAN • HEARTS ON ICE • RACOON CITY • TREAZONSZN • SOBER • LETHAL •"
+    },
+    "about_bio": {
+      "layout": "Asymmetrical split. Left: Large vertical portrait image. Right: Mono-spaced text blocks defining the artist's gritty persona. Staggered reveal."
+    },
+    "discography": {
+      "layout": "Grid of releases (grid-cols-1 md:grid-cols-2 lg:grid-cols-4). Hover reveals 'STREAM NOW' overlay.",
+      "data": [
+        { "title": "Run up the south", "year": "2026", "type": "Single" },
+        { "title": "TREAZONSZN", "year": "2024", "type": "Single" },
+        { "title": "Racoon City", "year": "2023", "type": "EP" },
+        { "title": "Hearts on Ice", "year": "2020", "type": "Album" }
+      ]
+    },
+    "videos": {
+      "layout": "Horizontal scroll or bento layout featuring YouTube embed thumbnails. Overlay play button on hover."
+    },
+    "tour": {
+      "layout": "List layout. Each row is a date, city, venue with a flex-1 border-b border-white/10 dotted line connecting to a 'TICKETS' button. High contrast."
+    },
+    "merch": {
+      "layout": "2-column or 3-column grid. Minimalist shop cards, pure photography focus."
+    },
+    "footer": {
+      "layout": "Massive typography 'BOOKING' + email links. Social links in monospace."
+    }
+  },
+  "media_and_images": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1672874926745-6ba2a12c2869?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHx1cmJhbiUyMG5pZ2h0JTIwc3RyZWV0JTIwZGFyayUyMGNpbmVtYXRpY3xlbnwwfHx8fDE3NzgzOTM1OTl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Urban night street, graffiti, cinematic dark texture (used with heavily darkened overlay)"
+    },
+    "artist_portrait": {
+      "url": "https://images.pexels.com/photos/27092707/pexels-photo-27092707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Young male artist with headphones and colored red/blue lighting, striking expression."
+    },
+    "stage_performance": {
+      "url": "https://images.unsplash.com/photo-1701460356554-b1fd41d0d010?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHw0fHxkYXJrJTIwY29uY2VydCUyMGNyb3dkJTIwcmVkJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzc4MzkzNTk4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Band performing on stage with heavy red lighting"
+    },
+    "album_cover_hearts_on_ice": {
+      "url": "https://images.unsplash.com/photo-1767684967164-e2099e20a79f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxpY3klMjBibHVlJTIwYWJzdHJhY3QlMjB0ZXh0dXJlJTIwZGFya3xlbnwwfHx8fDE3NzgzOTM2MDN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Cracked ice surface abstract texture for album art"
+    },
+    "merch_hoodie": {
+      "url": "https://images.unsplash.com/photo-1692844394432-dcd7c729762e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxibGFjayUyMGhvb2RpZSUyMG1vY2t1cCUyMGhhbmdpbmclMjBkYXJrJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzc4MzkzNjAzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Man in a black hoodie standing in a dark hallway, gritty streetwear mockup"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install and use Lenis for smooth scrolling.",
+    "Install framer-motion, react-fast-marquee, @phosphor-icons/react, lucide-react.",
+    "Strictly adhere to the dark theme colors provided. DO NOT use generic Vercel/Shadcn border radii. Add 'rounded-none' to all Shadcn components.",
+    "Implement the Ken Burns effect on the Hero using a slowly scaling motion.div.",
+    "Ensure the cookie consent and newsletter modals pop up logically (e.g. timeout or scroll-based for newsletter).",
+    "Use standard semantic HTML sections (e.g. <section id='music'>) for sticky nav anchor scrolling.",
+    "Images MUST NOT be placeholder URLs. Use the exact URLs provided in this guideline.",
+    "All interactive elements must have a data-testid attribute in kebab-case."
+  ]
+}
