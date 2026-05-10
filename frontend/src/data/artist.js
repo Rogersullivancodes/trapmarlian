@@ -1,0 +1,130 @@
+import React from "react";
+
+// Trapmarlian artist content — hardcoded for now (mirrors /api/artist response).
+export const ARTIST = {
+  name: "TRAPMARLIAN",
+  tagline: "Trap. Afro. Concrete poetry from the underground.",
+  bio_lines: [
+    "Trapmarlian is a contemporary trap and afro-beat recording artist whose catalog moves between hard 808 minimalism and melodic afro-leaning grooves.",
+    "Active throughout the 2020s, he has built a reputation on raw, atmospheric records released as singles, EPs and full-length projects — sometimes appearing under the alias AGRABAH — with a distinct, cinematic edge that bridges street pop and alt-trap.",
+  ],
+  facts: [
+    { k: "Aliases", v: "AGRABAH" },
+    { k: "Genres", v: "Trap · Afro-Beat · Alt-Trap · Street Pop" },
+    { k: "Based", v: "Lagos / Worldwide" },
+    { k: "Active", v: "2020 — Present" },
+  ],
+  releases: [
+    {
+      title: "Run up the south",
+      year: 2026,
+      type: "Single",
+      meta: "feat. Trapmarlian & Damzy",
+      cover: "https://images.unsplash.com/photo-1672874926745-6ba2a12c2869?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "TREAZONSZN",
+      year: 2024,
+      type: "Single",
+      meta: "Apple Music",
+      cover: "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Numb",
+      year: 2024,
+      type: "Single",
+      meta: "Apple Music",
+      cover: "https://images.unsplash.com/photo-1485579149621-3123dd979885?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Rollies",
+      year: 2024,
+      type: "Feature",
+      meta: "Westgocrazy ft. Sardony X & Trapmarlian",
+      cover: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Racoon City",
+      year: 2023,
+      type: "EP",
+      meta: "Stygian · Yolo · Plagued · Snooze $ Lost",
+      cover: "https://images.unsplash.com/photo-1542731662-0fc06b27e1f9?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Sober",
+      year: 2023,
+      type: "Single",
+      meta: "Apple Music",
+      cover: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Paroxysm",
+      year: 2023,
+      type: "Single",
+      meta: "Afro-Beat",
+      cover: "https://images.unsplash.com/photo-1527443060795-0402a218f9fd?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Lethal",
+      year: 2023,
+      type: "Single",
+      meta: "as AGRABAH",
+      cover: "https://images.unsplash.com/photo-1502773860571-211a597d6e4b?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      title: "Hearts on Ice",
+      year: 2020,
+      type: "Album",
+      meta: "Audiomack",
+      cover: "https://images.unsplash.com/photo-1767684967164-e2099e20a79f?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+  ],
+  videos: [
+    { id: "Ue5irO1-Uhk", title: "Trench Symphony — Documentary cut" },
+    { id: "lO3GJrWzQag", title: "Live Performance — Stage Set" },
+    { id: "0gEy0OY0F98", title: "Pocket Stage — Trap Session" },
+  ],
+  shows: [
+    { date: "MAR 14, 2026", city: "Lagos, NG", venue: "Eko Hotel Convention Hall", status: "Tickets" },
+    { date: "APR 02, 2026", city: "Accra, GH", venue: "Trade Fair Centre", status: "Tickets" },
+    { date: "APR 19, 2026", city: "London, UK", venue: "O2 Forum Kentish Town", status: "Tickets" },
+    { date: "MAY 08, 2026", city: "Toronto, CA", venue: "History", status: "Soon" },
+    { date: "MAY 22, 2026", city: "New York, US", venue: "Webster Hall", status: "Soon" },
+  ],
+  gallery: [
+    "https://images.pexels.com/photos/27092707/pexels-photo-27092707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=900",
+    "https://images.unsplash.com/photo-1701460356554-b1fd41d0d010?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1547355253-ff0740f6e8c1?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1471478331149-c72f17e33c73?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1485579149621-3123dd979885?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+    "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?crop=entropy&cs=srgb&fm=jpg&w=1200&q=80",
+  ],
+  merch: [
+    {
+      name: "AGRABAH Hoodie — Black",
+      price: "$72",
+      img: "https://images.unsplash.com/photo-1692844394432-dcd7c729762e?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      name: "Racoon City Tee — Bone",
+      price: "$38",
+      img: "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+    {
+      name: "Hearts on Ice Cap",
+      price: "$28",
+      img: "https://images.unsplash.com/photo-1521369909029-2afed882baee?crop=entropy&cs=srgb&fm=jpg&w=900&q=80",
+    },
+  ],
+  links: {
+    apple_music: "https://music.apple.com/us/artist/trapmarlian/1516247772",
+    audiomack: "https://audiomack.com/trapmarlian",
+    shazam: "https://www.shazam.com/artist/trapmarlian",
+    instagram: "https://instagram.com/",
+    twitter: "https://twitter.com/",
+    youtube: "https://youtube.com/",
+    spotify: "https://open.spotify.com/",
+  },
+};
